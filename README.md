@@ -1,4 +1,4 @@
-# Car Rental Database
+<h1 align="center">🚗 Car Rental Database 🚗</h1>
 
 A relational database for a car rental company, written in **Oracle SQL / PL/SQL**. It was built as a Databases course project at the Bucharest University of Economic Studies (ASE).
 
